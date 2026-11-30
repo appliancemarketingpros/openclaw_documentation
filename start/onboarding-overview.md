@@ -1,7 +1,7 @@
 ---
 title: Onboarding overview
 source_url: https://docs.openclaw.ai/start/onboarding-overview
-scraped_at: 2026-11-23
+scraped_at: 2026-11-30
 ---
 
 Get startedFirst steps
@@ -77,7 +77,7 @@ After inference works, OpenClaw continues its existing guided conversation for o
 
 If runtime preparation, Gateway startup, authentication, or dashboard loading fails, native onboarding opens at the relevant step with the error visible. The app menu also keeps native onboarding available for manual setup. Gateways without automatic setup use the existing native AI setup flow.
 
-Gemini CLI remains available as an explicitly configured runtime after setup, but Gemini CLI and Antigravity are not offered as detected inference routes. Use Google AI Studio API-key or Vertex AI for guided setup. The optional Gemini CLI runtime specifically requires an AI Studio API-key profile.
+Gemini CLI remains available as an explicitly configured runtime after setup, but Gemini CLI and Antigravity are not offered as detected inference routes. Use a Gemini API key or Vertex AI for guided setup. The optional Gemini CLI runtime specifically requires a Gemini API key profile.
 
 Full reference: [Onboarding (macOS App)](</start/onboarding>)
 

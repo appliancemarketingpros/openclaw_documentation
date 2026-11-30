@@ -1,7 +1,7 @@
 ---
 title: Provider directory
 source_url: https://docs.openclaw.ai/providers
-scraped_at: 2026-11-23
+scraped_at: 2026-11-30
 ---
 
 ModelsOverview
@@ -46,6 +46,7 @@ json5Copy code
   * [GitHub Copilot](</providers/github-copilot>)
   * [GMI Cloud](</providers/gmi>)
   * [Google (Gemini)](</providers/google>)
+  * [Google AI Ultra plan](</providers/google-ai-ultra-plan>)
   * [Gradium](</providers/gradium>)
   * [Groq (LPU inference)](</providers/groq>)
   * [Hugging Face (Inference)](</providers/huggingface>)
@@ -55,6 +56,7 @@ json5Copy code
   * [Liquid AI (Decision models)](</providers/liquid-ai>)
   * [Liquid Inference](</providers/liquid-inference>)
   * [LiteLLM (unified gateway)](</providers/litellm>)
+  * [Llama (llama.cpp's desktop app)](</providers/llama>)
   * [llama.cpp (managed or existing server)](</plugins/llama-cpp>)
   * [llmman (local + hybrid local/hosted models)](</providers/llmman>)
   * [LM Studio (local models)](</providers/lmstudio>)
