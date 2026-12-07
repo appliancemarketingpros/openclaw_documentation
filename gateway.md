@@ -1,7 +1,7 @@
 ---
 title: Gateway runbook
 source_url: https://docs.openclaw.ai/gateway
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 **Note**

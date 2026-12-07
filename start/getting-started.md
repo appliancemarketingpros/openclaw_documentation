@@ -1,7 +1,7 @@
 ---
 title: Getting started
 source_url: https://docs.openclaw.ai/start/getting-started
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 **Tip**

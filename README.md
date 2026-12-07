@@ -3,7 +3,7 @@
 > This repository contains a local Markdown mirror of the official [Openclaw documentation](https://docs.openclaw.ai/).
 > It is automatically updated every Monday to reflect any changes in the upstream documentation.
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-07
 
 ## Documentation Index
 
@@ -42,8 +42,7 @@
 
 ### Providers
 
-- [Google AI Ultra plan](providers/google-ai-ultra-plan.md) — [source](https://docs.openclaw.ai/providers/google-ai-ultra-plan)
-- [Llama](providers/llama.md) — [source](https://docs.openclaw.ai/providers/llama)
+- [Architect Inference](providers/architect-inference.md) — [source](https://docs.openclaw.ai/providers/architect-inference)
 - [Provider directory](providers.md) — [source](https://docs.openclaw.ai/providers)
 
 ### Platforms
@@ -68,11 +67,11 @@
 
 ### Releases
 
-- [v2026.11.10](releases/2026.11.10.md) — [source](https://docs.openclaw.ai/releases/2026.11.10)
-- [v2026.11.11](releases/2026.11.11.md) — [source](https://docs.openclaw.ai/releases/2026.11.11)
-- [v2026.11.12](releases/2026.11.12.md) — [source](https://docs.openclaw.ai/releases/2026.11.12)
-- [v2026.11.8](releases/2026.11.8.md) — [source](https://docs.openclaw.ai/releases/2026.11.8)
-- [v2026.11.9](releases/2026.11.9.md) — [source](https://docs.openclaw.ai/releases/2026.11.9)
+- [v2026.11.13](releases/2026.11.13.md) — [source](https://docs.openclaw.ai/releases/2026.11.13)
+- [v2026.12.1](releases/2026.12.1.md) — [source](https://docs.openclaw.ai/releases/2026.12.1)
+- [v2026.12.2](releases/2026.12.2.md) — [source](https://docs.openclaw.ai/releases/2026.12.2)
+- [v2026.12.3](releases/2026.12.3.md) — [source](https://docs.openclaw.ai/releases/2026.12.3)
+- [v2026.12.4](releases/2026.12.4.md) — [source](https://docs.openclaw.ai/releases/2026.12.4)
 
 ---
 

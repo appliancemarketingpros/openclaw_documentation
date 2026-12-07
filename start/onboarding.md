@@ -1,7 +1,7 @@
 ---
 title: Onboarding (macOS app)
 source_url: https://docs.openclaw.ai/start/onboarding
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 **Tip**

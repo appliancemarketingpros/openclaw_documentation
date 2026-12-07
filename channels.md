@@ -1,7 +1,7 @@
 ---
 title: Chat channels
 source_url: https://docs.openclaw.ai/channels
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 ChannelsOverview

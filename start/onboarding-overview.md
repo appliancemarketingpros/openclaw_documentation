@@ -1,7 +1,7 @@
 ---
 title: Onboarding overview
 source_url: https://docs.openclaw.ai/start/onboarding-overview
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 Get startedFirst steps

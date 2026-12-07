@@ -1,7 +1,7 @@
 ---
 title: Linux server
 source_url: https://docs.openclaw.ai/vps
-scraped_at: 2026-11-30
+scraped_at: 2026-12-07
 ---
 
 InstallHosting
@@ -54,15 +54,15 @@ Docs: [Nodes](</nodes>), [Nodes CLI](</cli/nodes>).
 
 ## Startup tuning for small VMs and ARM hosts
 
-If CLI commands feel slow on low-power VMs (or ARM hosts), enable Node's module compile cache:
+If packaged CLI commands feel slow on low-power VMs (or ARM hosts), use Node's module compile cache for individual commands, not the Gateway service:
 
 bashCopy code
 [code]
-    grep -q 'NODE_COMPILE_CACHE=/var/tmp/openclaw-compile-cache' ~/.bashrc || cat >> ~/.bashrc <<'EOF'export NODE_COMPILE_CACHE=/var/tmp/openclaw-compile-cachemkdir -p /var/tmp/openclaw-compile-cacheexport OPENCLAW_NO_RESPAWN=1EOFsource ~/.bashrc
+    mkdir -p /var/tmp/openclaw-compile-cacheNODE_COMPILE_CACHE=/var/tmp/openclaw-compile-cache openclaw status
 [/code]
 
-  * `NODE_COMPILE_CACHE` improves repeated command and worker startup times; the first run warms the cache. The Gateway main thread stays uncached to avoid synchronous cache writes delaying startup or shutdown; see the [Gateway cache policy](</gateway#module-compile-cache>).
-  * `OPENCLAW_NO_RESPAWN=1` keeps routine Gateway restarts in-process, which avoids extra process handoffs and keeps PID tracking simple on small hosts.
+  * `NODE_COMPILE_CACHE` improves repeated CLI command startup; the first run warms the cache. The managed Gateway's default environment keeps its main thread uncached; see the [Gateway cache policy](</gateway#module-compile-cache>).
+  * Keep `OPENCLAW_NO_RESPAWN` and `NODE_COMPILE_CACHE` out of a launcher-managed Gateway service. If you copied earlier exports into a shell startup file or service drop-in, remove them and follow the [update recovery steps](</install/updating#startup-tuning-blocks-updates>) to clear the service environment, restart, and retry.
   * For Raspberry Pi specifics, see [Raspberry Pi](</install/raspberry-pi>).
 
 
@@ -70,7 +70,6 @@ bashCopy code
 
 For VM hosts using `systemd`, consider:
 
-  * Service env for a stable startup path: `OPENCLAW_NO_RESPAWN=1` and `NODE_COMPILE_CACHE=/var/tmp/openclaw-compile-cache`
   * A longer startup timeout for slow hosts: `TimeoutStartSec=90`.
   * The managed unit owns the generic restart policy: `Restart=always`, `RestartSec=5`.
   * SSD-backed disks for state/cache paths to reduce random-I/O cold-start penalties.
@@ -85,7 +84,7 @@ bashCopy code
 
 iniCopy code
 [code]
-    [Service]Environment=OPENCLAW_NO_RESPAWN=1Environment=NODE_COMPILE_CACHE=/var/tmp/openclaw-compile-cacheTimeoutStartSec=90
+    [Service]TimeoutStartSec=90
 [/code]
 
 If you deliberately installed a system unit instead, edit it via `sudo systemctl edit openclaw-gateway.service`.
