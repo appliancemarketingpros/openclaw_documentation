@@ -1,7 +1,7 @@
 ---
 title: Provider directory
 source_url: https://docs.openclaw.ai/providers
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 ModelsOverview
@@ -47,6 +47,7 @@ json5Copy code
   * [GitHub Copilot](</providers/github-copilot>)
   * [GMI Cloud](</providers/gmi>)
   * [Google (Gemini)](</providers/google>)
+  * [Google AI Ultra plan](</providers/google-ai-ultra-plan>)
   * [Gradium](</providers/gradium>)
   * [Groq (LPU inference)](</providers/groq>)
   * [Hugging Face (Inference)](</providers/huggingface>)

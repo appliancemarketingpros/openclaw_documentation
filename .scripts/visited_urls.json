@@ -2,128 +2,128 @@
   "https://docs.openclaw.ai/": {
     "title": "OpenClaw",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/index.md",
-    "hash": "39db1faa99d79fd1838a47c95f9fc677",
-    "last_scraped": "2026-12-07 17:44:07"
+    "hash": "c7b73945be87fed3d65c0225479e7511",
+    "last_scraped": "2026-12-14 23:44:05"
   },
   "https://docs.openclaw.ai/install": {
     "title": "Install",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/install.md",
-    "hash": "9cd53a00865a5405843e75bc81a62fdd",
-    "last_scraped": "2026-12-07 17:44:08"
+    "hash": "d94cb5541d5d028ef6783781d11fe102",
+    "last_scraped": "2026-12-14 23:44:05"
   },
   "https://docs.openclaw.ai/channels": {
     "title": "Chat channels",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/channels.md",
-    "hash": "c1b5d1f8438d84a613753e428d11fa81",
-    "last_scraped": "2026-12-07 17:44:09"
+    "hash": "fb7ac130bb0717e7cf2ee0a398d6e7ad",
+    "last_scraped": "2026-12-14 23:44:06"
   },
   "https://docs.openclaw.ai/concepts/architecture": {
     "title": "Gateway architecture",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/concepts/architecture.md",
-    "hash": "677995f58737e24ec41aa41d1bf5f702",
-    "last_scraped": "2026-12-07 17:44:10"
+    "hash": "efb4dbefbcf42b6546b1b5b323940967",
+    "last_scraped": "2026-12-14 23:44:07"
   },
   "https://docs.openclaw.ai/tools": {
     "title": "Overview",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/tools.md",
-    "hash": "ad7b270e58d9e3576e44345661becccd",
-    "last_scraped": "2026-12-07 17:44:11"
+    "hash": "76d9e0540d2852bb825037122a1be714",
+    "last_scraped": "2026-12-14 23:44:08"
   },
   "https://docs.openclaw.ai/providers": {
     "title": "Provider directory",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/providers.md",
-    "hash": "b569ab848e29820483cd515b7281caf5",
-    "last_scraped": "2026-12-07 17:44:12"
+    "hash": "36e1dd4289852c7ed1282b60d1f5b47c",
+    "last_scraped": "2026-12-14 23:44:09"
   },
   "https://docs.openclaw.ai/platforms": {
     "title": "Platforms",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/platforms.md",
-    "hash": "9c76e95107055fb042eddc3b8de9c291",
-    "last_scraped": "2026-12-07 17:44:13"
+    "hash": "0a67bfe568246187b5384a610ded3441",
+    "last_scraped": "2026-12-14 23:44:10"
   },
   "https://docs.openclaw.ai/gateway": {
     "title": "Gateway runbook",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/gateway.md",
-    "hash": "70c4b561b605a192ebac3d7ac9baca21",
-    "last_scraped": "2026-12-07 17:44:14"
+    "hash": "c689ffc25831af9e70687d47658695e7",
+    "last_scraped": "2026-12-14 23:44:11"
   },
   "https://docs.openclaw.ai/cli": {
     "title": "CLI reference",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/cli.md",
-    "hash": "b8760fe3ffcb1d86624220febf1c9ffb",
-    "last_scraped": "2026-12-07 17:44:15"
+    "hash": "79062b13e18b893b17e68eb83e66ab65",
+    "last_scraped": "2026-12-14 23:44:12"
   },
   "https://docs.openclaw.ai/help": {
     "title": "Help",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/help.md",
-    "hash": "066f99d282013b7f5fde2173a8618526",
-    "last_scraped": "2026-12-07 17:44:16"
+    "hash": "335973abbf77a0f6b73f7b211a34e3b2",
+    "last_scraped": "2026-12-14 23:44:14"
   },
   "https://docs.openclaw.ai/start/getting-started": {
     "title": "Getting started",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/getting-started.md",
-    "hash": "0ac5485f88a824b5afd78b2516bf596c",
-    "last_scraped": "2026-12-07 17:44:17"
+    "hash": "ccb134df391152b5841944af1cf78b79",
+    "last_scraped": "2026-12-14 23:44:15"
   },
   "https://docs.openclaw.ai/start/onboarding-overview": {
     "title": "Onboarding overview",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/onboarding-overview.md",
-    "hash": "415d5a52a8fbd347d82ff403d5659e42",
-    "last_scraped": "2026-12-07 17:44:18"
+    "hash": "667f250324bd0b0433ff7c50013ee755",
+    "last_scraped": "2026-12-14 23:44:15"
   },
   "https://docs.openclaw.ai/start/wizard": {
     "title": "Onboarding (CLI)",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard.md",
-    "hash": "cf078caebf83589322a6fa428a7fd0d2",
-    "last_scraped": "2026-12-07 17:44:19"
+    "hash": "7876c77abaeafbf7e11cc50b05b4d9f7",
+    "last_scraped": "2026-12-14 23:44:16"
   },
   "https://docs.openclaw.ai/start/onboarding": {
     "title": "Onboarding (macOS app)",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/onboarding.md",
-    "hash": "5c2849132c45b4ae5138ae6b3c214a76",
-    "last_scraped": "2026-12-07 17:44:20"
+    "hash": "efcda37475f73d308f4eadcc7c34d815",
+    "last_scraped": "2026-12-14 23:44:17"
   },
   "https://docs.openclaw.ai/start/openclaw": {
     "title": "Personal assistant setup",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/openclaw.md",
-    "hash": "5633c66d4b1e1a928dbf4d63b0798613",
-    "last_scraped": "2026-12-07 17:44:21"
+    "hash": "a1a47a8e1a0ecd17cc333636d54fcb41",
+    "last_scraped": "2026-12-14 23:44:18"
   },
   "https://docs.openclaw.ai/start/wizard-cli-reference": {
     "title": "CLI setup reference",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard-cli-reference.md",
-    "hash": "7a17e3ecfcd8b6b821234ef482dc8383",
-    "last_scraped": "2026-12-07 17:44:22"
+    "hash": "87b4ab34065f1cab44b1229e7ee4ba7d",
+    "last_scraped": "2026-12-14 23:44:19"
   },
   "https://docs.openclaw.ai/start/wizard-cli-automation": {
     "title": "CLI automation",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard-cli-automation.md",
-    "hash": "2a7dec02f13b451584c8e750f1d2e0c2",
-    "last_scraped": "2026-12-07 17:44:22"
+    "hash": "815f05bf988dda88163d28adca671de7",
+    "last_scraped": "2026-12-14 23:44:20"
   },
   "https://docs.openclaw.ai/start/showcase": {
     "title": "Showcase",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/showcase.md",
-    "hash": "43bcdce4d39e3ac40e4a385414964ece",
-    "last_scraped": "2026-12-07 17:44:23"
+    "hash": "d11043f1a818785c1f233360646a434b",
+    "last_scraped": "2026-12-14 23:44:21"
   },
   "https://docs.openclaw.ai/concepts/features": {
     "title": "Features",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/concepts/features.md",
-    "hash": "1be1892d42ce6c7acbf3b7641789c84d",
-    "last_scraped": "2026-12-07 17:44:24"
+    "hash": "1f17a45ac9b5ea2e0b8dfd9d1a628fff",
+    "last_scraped": "2026-12-14 23:44:22"
   },
   "https://docs.openclaw.ai/start/setup": {
     "title": "Setup",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/setup.md",
-    "hash": "2071d7f3f487d3b75338144273d3d165",
-    "last_scraped": "2026-12-07 17:44:25"
+    "hash": "ee089d4486198785157c14f48b2193fb",
+    "last_scraped": "2026-12-14 23:44:23"
   },
   "https://docs.openclaw.ai/vps": {
     "title": "Linux server",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/vps.md",
-    "hash": "09c921121df3070e0cf3fc982828d70f",
-    "last_scraped": "2026-12-07 17:44:26"
+    "hash": "4c5038426647763f542aea97b55d840f",
+    "last_scraped": "2026-12-14 23:44:24"
   },
   "https://docs.openclaw.ai/web": {
     "title": "Web",
@@ -116033,5 +116033,104 @@
     "title": null,
     "error": true,
     "last_scraped": "2026-12-07 17:44:38"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.7": {
+    "title": "v2026.12.7",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.7.md",
+    "hash": "a08cbf2af698af2424037c5bcd700107",
+    "last_scraped": "2026-12-14 23:44:25"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.5": {
+    "title": "v2026.12.5",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.5.md",
+    "hash": "271de43c2e6a8879824fb58e33f54e4f",
+    "last_scraped": "2026-12-14 23:44:26"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.9": {
+    "title": "v2026.12.9",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.9.md",
+    "hash": "f98c1d090b328961f8a70056a50da4d9",
+    "last_scraped": "2026-12-14 23:44:27"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.8": {
+    "title": "v2026.12.8",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.8.md",
+    "hash": "86797d284f419ea201fca698c86ed68e",
+    "last_scraped": "2026-12-14 23:44:28"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.11": {
+    "title": "v2026.12.11",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.11.md",
+    "hash": "e1bdb5c9e45cf27ff0ea38cb0352962f",
+    "last_scraped": "2026-12-14 23:44:29"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.6": {
+    "title": "v2026.12.6",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.6.md",
+    "hash": "2ca387e478629f602bdf10767e4dcc8a",
+    "last_scraped": "2026-12-14 23:44:30"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.10": {
+    "title": "v2026.12.10",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.10.md",
+    "hash": "0f645cf694a34ac80bc2d494ce9ea468",
+    "last_scraped": "2026-12-14 23:44:31"
+  },
+  "https://docs.openclaw.ai/platforms/mobile-store-release-readiness": {
+    "title": "Mobile store release readiness",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/platforms/mobile-store-release-readiness.md",
+    "hash": "3b1d447013f629e42519b8aa8c7f343f",
+    "last_scraped": "2026-12-14 23:44:32"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.7.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:32"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.5.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:33"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.9.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:34"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.8.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:35"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.11.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:36"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.6.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:36"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.10.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:37"
+  },
+  "https://docs.openclaw.ai/platforms/mobile-store-release-readiness.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:38"
+  },
+  "https://docs.openclaw.ai/platforms/mobile-privacy-disclosures": {
+    "title": "Mobile privacy disclosure review",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/platforms/mobile-privacy-disclosures.md",
+    "hash": "661b32811f710ae925f8e4ab1bb2824b",
+    "last_scraped": "2026-12-14 23:44:39"
+  },
+  "https://docs.openclaw.ai/platforms/mobile-privacy-disclosures.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-14 23:44:40"
   }
 }

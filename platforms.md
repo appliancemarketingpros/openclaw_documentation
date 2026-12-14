@@ -1,7 +1,7 @@
 ---
 title: Platforms
 source_url: https://docs.openclaw.ai/platforms
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 PlatformsPlatforms overview
@@ -38,6 +38,7 @@ Companion apps exist for Linux, Windows Hub, macOS (menu bar app), and mobile no
   * Install guide: [Getting Started](</start/getting-started>)
   * Windows Hub: [Windows](</platforms/windows>)
   * Gateway runbook: [Gateway](</gateway>)
+  * Mobile release evidence: [Mobile store release readiness](</platforms/mobile-store-release-readiness>)
   * Gateway configuration: [Configuration](</gateway/configuration>)
   * Service status: `openclaw gateway status`
 

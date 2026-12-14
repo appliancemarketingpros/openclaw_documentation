@@ -1,7 +1,7 @@
 ---
 title: Help
 source_url: https://docs.openclaw.ai/help
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 HelpStart here

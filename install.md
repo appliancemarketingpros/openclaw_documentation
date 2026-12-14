@@ -1,7 +1,7 @@
 ---
 title: Install
 source_url: https://docs.openclaw.ai/install
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 **Note**

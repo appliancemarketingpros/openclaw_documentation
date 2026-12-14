@@ -1,7 +1,7 @@
 ---
 title: Onboarding (CLI)
 source_url: https://docs.openclaw.ai/start/wizard
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 **Info**

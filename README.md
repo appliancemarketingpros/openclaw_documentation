@@ -3,7 +3,7 @@
 > This repository contains a local Markdown mirror of the official [Openclaw documentation](https://docs.openclaw.ai/).
 > It is automatically updated every Monday to reflect any changes in the upstream documentation.
 
-**Last updated:** 2026-12-07
+**Last updated:** 2026-12-14
 
 ## Documentation Index
 
@@ -42,11 +42,12 @@
 
 ### Providers
 
-- [Architect Inference](providers/architect-inference.md) — [source](https://docs.openclaw.ai/providers/architect-inference)
 - [Provider directory](providers.md) — [source](https://docs.openclaw.ai/providers)
 
 ### Platforms
 
+- [Mobile privacy disclosure review](platforms/mobile-privacy-disclosures.md) — [source](https://docs.openclaw.ai/platforms/mobile-privacy-disclosures)
+- [Mobile store release readiness](platforms/mobile-store-release-readiness.md) — [source](https://docs.openclaw.ai/platforms/mobile-store-release-readiness)
 - [Platforms](platforms.md) — [source](https://docs.openclaw.ai/platforms)
 
 ### Gateway
@@ -67,11 +68,13 @@
 
 ### Releases
 
-- [v2026.11.13](releases/2026.11.13.md) — [source](https://docs.openclaw.ai/releases/2026.11.13)
-- [v2026.12.1](releases/2026.12.1.md) — [source](https://docs.openclaw.ai/releases/2026.12.1)
-- [v2026.12.2](releases/2026.12.2.md) — [source](https://docs.openclaw.ai/releases/2026.12.2)
-- [v2026.12.3](releases/2026.12.3.md) — [source](https://docs.openclaw.ai/releases/2026.12.3)
-- [v2026.12.4](releases/2026.12.4.md) — [source](https://docs.openclaw.ai/releases/2026.12.4)
+- [v2026.12.10](releases/2026.12.10.md) — [source](https://docs.openclaw.ai/releases/2026.12.10)
+- [v2026.12.11](releases/2026.12.11.md) — [source](https://docs.openclaw.ai/releases/2026.12.11)
+- [v2026.12.5](releases/2026.12.5.md) — [source](https://docs.openclaw.ai/releases/2026.12.5)
+- [v2026.12.6](releases/2026.12.6.md) — [source](https://docs.openclaw.ai/releases/2026.12.6)
+- [v2026.12.7](releases/2026.12.7.md) — [source](https://docs.openclaw.ai/releases/2026.12.7)
+- [v2026.12.8](releases/2026.12.8.md) — [source](https://docs.openclaw.ai/releases/2026.12.8)
+- [v2026.12.9](releases/2026.12.9.md) — [source](https://docs.openclaw.ai/releases/2026.12.9)
 
 ---
 

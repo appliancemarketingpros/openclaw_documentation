@@ -1,7 +1,7 @@
 ---
 title: Features
 source_url: https://docs.openclaw.ai/concepts/features
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 Get startedOverview

@@ -1,7 +1,7 @@
 ---
 title: Gateway architecture
 source_url: https://docs.openclaw.ai/concepts/architecture
-scraped_at: 2026-12-07
+scraped_at: 2026-12-14
 ---
 
 [code]
