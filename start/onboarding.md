@@ -1,9 +1,9 @@
 ---
-title: Onboarding (macOS app)
+title: Onboarding
 source_url: https://docs.openclaw.ai/start/onboarding
-scraped_at: 2026-12-14
+scraped_at: 2026-12-21
 ---
 
-**Tip**
+**Info**
 
-[Download OpenClaw for macOS](</platforms/macos#download>) first. For terminal-based setup, see [Onboarding overview](</start/onboarding-overview>).
+On a fresh install, run `npx openclaw@latest` and choose **Quick start** for the browser dashboard. Reopen it later with `openclaw dashboard`. Docs: [Dashboard](</web/dashboard>).

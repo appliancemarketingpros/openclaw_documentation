@@ -1,7 +1,7 @@
 ---
 title: Provider directory
 source_url: https://docs.openclaw.ai/providers
-scraped_at: 2026-12-14
+scraped_at: 2026-12-21
 ---
 
 ModelsOverview
@@ -19,6 +19,8 @@ json5Copy code
 [code]
     {  agents: { defaults: { model: { primary: "anthropic/claude-opus-4-6" } } },}
 [/code]
+
+Hosted providers with an OpenAI-compatible API share one setup flow: see [OpenAI-compatible providers](</providers/openai-compatible>).
 
 ## Provider docs
 

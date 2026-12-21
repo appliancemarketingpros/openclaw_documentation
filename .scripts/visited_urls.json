@@ -2,128 +2,128 @@
   "https://docs.openclaw.ai/": {
     "title": "OpenClaw",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/index.md",
-    "hash": "c7b73945be87fed3d65c0225479e7511",
-    "last_scraped": "2026-12-14 23:44:05"
+    "hash": "d083d52adfe1136c236f6ee5cd5723a9",
+    "last_scraped": "2026-12-21 13:41:56"
   },
   "https://docs.openclaw.ai/install": {
     "title": "Install",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/install.md",
-    "hash": "d94cb5541d5d028ef6783781d11fe102",
-    "last_scraped": "2026-12-14 23:44:05"
+    "hash": "03120a61f7c2aecc282b5c3e256b4aae",
+    "last_scraped": "2026-12-21 13:41:57"
   },
   "https://docs.openclaw.ai/channels": {
     "title": "Chat channels",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/channels.md",
-    "hash": "fb7ac130bb0717e7cf2ee0a398d6e7ad",
-    "last_scraped": "2026-12-14 23:44:06"
+    "hash": "efb6ec997c2cb02d464ac6bf3b1beeac",
+    "last_scraped": "2026-12-21 13:41:58"
   },
   "https://docs.openclaw.ai/concepts/architecture": {
     "title": "Gateway architecture",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/concepts/architecture.md",
-    "hash": "efb4dbefbcf42b6546b1b5b323940967",
-    "last_scraped": "2026-12-14 23:44:07"
+    "hash": "bcba740650c36fdb67e61e26ff736797",
+    "last_scraped": "2026-12-21 13:41:59"
   },
   "https://docs.openclaw.ai/tools": {
     "title": "Overview",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/tools.md",
-    "hash": "76d9e0540d2852bb825037122a1be714",
-    "last_scraped": "2026-12-14 23:44:08"
+    "hash": "b49633ad1763b2160b5687e6e868a7ac",
+    "last_scraped": "2026-12-21 13:42:00"
   },
   "https://docs.openclaw.ai/providers": {
     "title": "Provider directory",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/providers.md",
-    "hash": "36e1dd4289852c7ed1282b60d1f5b47c",
-    "last_scraped": "2026-12-14 23:44:09"
+    "hash": "0ae3fbf638f64e9efdc26936b61b9194",
+    "last_scraped": "2026-12-21 13:42:00"
   },
   "https://docs.openclaw.ai/platforms": {
     "title": "Platforms",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/platforms.md",
-    "hash": "0a67bfe568246187b5384a610ded3441",
-    "last_scraped": "2026-12-14 23:44:10"
+    "hash": "87bbc9cda949c5f5eb3564851ec801f8",
+    "last_scraped": "2026-12-21 13:42:01"
   },
   "https://docs.openclaw.ai/gateway": {
     "title": "Gateway runbook",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/gateway.md",
-    "hash": "c689ffc25831af9e70687d47658695e7",
-    "last_scraped": "2026-12-14 23:44:11"
+    "hash": "46942549cadfcb58f64752df764e7611",
+    "last_scraped": "2026-12-21 13:42:02"
   },
   "https://docs.openclaw.ai/cli": {
     "title": "CLI reference",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/cli.md",
-    "hash": "79062b13e18b893b17e68eb83e66ab65",
-    "last_scraped": "2026-12-14 23:44:12"
+    "hash": "bd0a363388ba3babf4b63f42ee4744e4",
+    "last_scraped": "2026-12-21 13:42:03"
   },
   "https://docs.openclaw.ai/help": {
     "title": "Help",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/help.md",
-    "hash": "335973abbf77a0f6b73f7b211a34e3b2",
-    "last_scraped": "2026-12-14 23:44:14"
+    "hash": "f8008725e1f1d86a55d021a00d23c7cf",
+    "last_scraped": "2026-12-21 13:42:04"
   },
   "https://docs.openclaw.ai/start/getting-started": {
     "title": "Getting started",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/getting-started.md",
-    "hash": "ccb134df391152b5841944af1cf78b79",
-    "last_scraped": "2026-12-14 23:44:15"
+    "hash": "50d3b11569f892a3b0c17b46aa16336b",
+    "last_scraped": "2026-12-21 13:42:05"
   },
   "https://docs.openclaw.ai/start/onboarding-overview": {
-    "title": "Onboarding overview",
+    "title": "Onboarding Overview",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/onboarding-overview.md",
-    "hash": "667f250324bd0b0433ff7c50013ee755",
-    "last_scraped": "2026-12-14 23:44:15"
+    "hash": "de250de892806f3097ab4d365cc03376",
+    "last_scraped": "2026-12-21 13:42:06"
   },
   "https://docs.openclaw.ai/start/wizard": {
-    "title": "Onboarding (CLI)",
+    "title": "Wizard",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard.md",
-    "hash": "7876c77abaeafbf7e11cc50b05b4d9f7",
-    "last_scraped": "2026-12-14 23:44:16"
+    "hash": "521aed4e22cc630f7337aa4a79eda38b",
+    "last_scraped": "2026-12-21 13:42:06"
   },
   "https://docs.openclaw.ai/start/onboarding": {
-    "title": "Onboarding (macOS app)",
+    "title": "Onboarding",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/onboarding.md",
-    "hash": "efcda37475f73d308f4eadcc7c34d815",
-    "last_scraped": "2026-12-14 23:44:17"
+    "hash": "ec31207704c948dfabad2ba85a4adead",
+    "last_scraped": "2026-12-21 13:42:07"
   },
   "https://docs.openclaw.ai/start/openclaw": {
     "title": "Personal assistant setup",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/openclaw.md",
-    "hash": "a1a47a8e1a0ecd17cc333636d54fcb41",
-    "last_scraped": "2026-12-14 23:44:18"
+    "hash": "974151384b385840f780a306902bdd63",
+    "last_scraped": "2026-12-21 13:42:08"
   },
   "https://docs.openclaw.ai/start/wizard-cli-reference": {
     "title": "CLI setup reference",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard-cli-reference.md",
-    "hash": "87b4ab34065f1cab44b1229e7ee4ba7d",
-    "last_scraped": "2026-12-14 23:44:19"
+    "hash": "51040f46f7af12b401873b56dfac7597",
+    "last_scraped": "2026-12-21 13:42:09"
   },
   "https://docs.openclaw.ai/start/wizard-cli-automation": {
     "title": "CLI automation",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/wizard-cli-automation.md",
-    "hash": "815f05bf988dda88163d28adca671de7",
-    "last_scraped": "2026-12-14 23:44:20"
+    "hash": "6021d60e15e038f498715d13d99763e6",
+    "last_scraped": "2026-12-21 13:42:10"
   },
   "https://docs.openclaw.ai/start/showcase": {
     "title": "Showcase",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/showcase.md",
-    "hash": "d11043f1a818785c1f233360646a434b",
-    "last_scraped": "2026-12-14 23:44:21"
+    "hash": "45b11cea023c576d3b86d31a891b3ba6",
+    "last_scraped": "2026-12-21 13:42:11"
   },
   "https://docs.openclaw.ai/concepts/features": {
     "title": "Features",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/concepts/features.md",
-    "hash": "1f17a45ac9b5ea2e0b8dfd9d1a628fff",
-    "last_scraped": "2026-12-14 23:44:22"
+    "hash": "39aebdfb0377f683bbf933fce9387267",
+    "last_scraped": "2026-12-21 13:42:12"
   },
   "https://docs.openclaw.ai/start/setup": {
     "title": "Setup",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/start/setup.md",
-    "hash": "ee089d4486198785157c14f48b2193fb",
-    "last_scraped": "2026-12-14 23:44:23"
+    "hash": "de1fda52df3be252db127f40935cb1d1",
+    "last_scraped": "2026-12-21 13:42:14"
   },
   "https://docs.openclaw.ai/vps": {
     "title": "Linux server",
     "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/vps.md",
-    "hash": "4c5038426647763f542aea97b55d840f",
-    "last_scraped": "2026-12-14 23:44:24"
+    "hash": "64cbe6d168b514d67de6f9818cb5522d",
+    "last_scraped": "2026-12-21 13:42:14"
   },
   "https://docs.openclaw.ai/web": {
     "title": "Web",
@@ -116132,5 +116132,368 @@
     "title": null,
     "error": true,
     "last_scraped": "2026-12-14 23:44:40"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/sandbox-streaming": {
+    "title": "Codex sandbox process streaming",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/sandbox-streaming.md",
+    "hash": "f9be1718a20dc2bb3ad4c18168ce8e8b",
+    "last_scraped": "2026-12-21 13:42:15"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/hooks": {
+    "title": "Codex hook boundaries",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/hooks.md",
+    "hash": "5c24f3fb4837cc6d98c952d98234afa3",
+    "last_scraped": "2026-12-21 13:42:16"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/workspace-bootstrap-files": {
+    "title": "Codex workspace bootstrap files",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/workspace-bootstrap-files.md",
+    "hash": "555dd46608e5fe43e7f8db4bb09a5954",
+    "last_scraped": "2026-12-21 13:42:17"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.14": {
+    "title": "v2026.12.14",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.14.md",
+    "hash": "cec2a09e999a4a0165b198cc44331702",
+    "last_scraped": "2026-12-21 13:42:18"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/v1-support-contract": {
+    "title": "Codex runtime v1 support contract",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/v1-support-contract.md",
+    "hash": "44cdd98db0399380270a8fc88d807135",
+    "last_scraped": "2026-12-21 13:42:19"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.16": {
+    "title": "v2026.12.16",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.16.md",
+    "hash": "025e264a30e5c72dd15b2c775ec94895",
+    "last_scraped": "2026-12-21 13:42:20"
+  },
+  "https://docs.openclaw.ai/providers/openai-compatible": {
+    "title": "OpenAI-compatible providers",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/providers/openai-compatible.md",
+    "hash": "c6b230680d03fb419619fa11b9372dc9",
+    "last_scraped": "2026-12-21 13:42:21"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/recovery": {
+    "title": "Codex process recovery",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/recovery.md",
+    "hash": "979333d91f2dc3f908a444b0c7b17d38",
+    "last_scraped": "2026-12-21 13:42:22"
+  },
+  "https://docs.openclaw.ai/tools/browser/chromium-browsers": {
+    "title": "Chromium browsers",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/tools/browser/chromium-browsers.md",
+    "hash": "e1797a09d24398cec5c06d29274bf4b1",
+    "last_scraped": "2026-12-21 13:42:23"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/instructions-and-media": {
+    "title": "Codex instructions, context, and media",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/instructions-and-media.md",
+    "hash": "780f53e4ccbff81252c195a2f57ff037",
+    "last_scraped": "2026-12-21 13:42:24"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/auth": {
+    "title": "Codex auth and environment isolation",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/auth.md",
+    "hash": "25492eb16228872e9c4606a8c24a8cf2",
+    "last_scraped": "2026-12-21 13:42:25"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.17": {
+    "title": "v2026.12.17",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.17.md",
+    "hash": "da8bf7174394a2a40755b41db3d862bc",
+    "last_scraped": "2026-12-21 13:42:26"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/dynamic-tools": {
+    "title": "Codex dynamic tools",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/dynamic-tools.md",
+    "hash": "a8f88eb6954f1d3234a3f58828049e24",
+    "last_scraped": "2026-12-21 13:42:27"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/timeouts": {
+    "title": "Codex timeouts and turn settlement",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/timeouts.md",
+    "hash": "c6fc8b93509ec1ba0cfc13cc873217d4",
+    "last_scraped": "2026-12-21 13:42:28"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/approval-and-sandbox": {
+    "title": "Codex approval and sandbox modes",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/approval-and-sandbox.md",
+    "hash": "fa2b8dc22320e6bf95d2f7113ff73601",
+    "last_scraped": "2026-12-21 13:42:29"
+  },
+  "https://docs.openclaw.ai/channels/discord/sessions-and-events": {
+    "title": "Discord sessions and events",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/channels/discord/sessions-and-events.md",
+    "hash": "de35ca728fd5b90d2f587daff35a44bf",
+    "last_scraped": "2026-12-21 13:42:30"
+  },
+  "https://docs.openclaw.ai/cli/browser-files-state-debugging": {
+    "title": "Browser files, state, and debugging",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/cli/browser-files-state-debugging.md",
+    "hash": "0b9b9178f6046fc0fe1da2ddb63683fa",
+    "last_scraped": "2026-12-21 13:42:31"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/model-discovery": {
+    "title": "Codex model discovery",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/model-discovery.md",
+    "hash": "0f1109208d476d2408ede4d4c9a3fcd1",
+    "last_scraped": "2026-12-21 13:42:32"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/supervision": {
+    "title": "Codex session catalog and supervision",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/supervision.md",
+    "hash": "d73bf9fccbaf4b354f939f30acac302e",
+    "last_scraped": "2026-12-21 13:42:33"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/threads": {
+    "title": "Codex thread bindings and supervision",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/threads.md",
+    "hash": "8995028d3d1b7bcd289f8f698d86e44d",
+    "last_scraped": "2026-12-21 13:42:34"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/permissions": {
+    "title": "Codex native permissions and elicitations",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/permissions.md",
+    "hash": "c6fba3d4d6a12061e73003efa431a008",
+    "last_scraped": "2026-12-21 13:42:34"
+  },
+  "https://docs.openclaw.ai/channels/troubleshooting-teams-slack-telegram": {
+    "title": "Microsoft Teams, Slack, and Telegram troubleshooting",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/channels/troubleshooting-teams-slack-telegram.md",
+    "hash": "3cd3c7aa2b57d4788975f36c0a7dc854",
+    "last_scraped": "2026-12-21 13:42:35"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/restricted-turns": {
+    "title": "Codex restricted turns",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/restricted-turns.md",
+    "hash": "236eb1df280982f4393a440bc2ba9855",
+    "last_scraped": "2026-12-21 13:42:36"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/queue-and-feedback": {
+    "title": "Codex queue steering and feedback upload",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/queue-and-feedback.md",
+    "hash": "b6be9ab57f1cafbc8984a3ffbf053edd",
+    "last_scraped": "2026-12-21 13:42:37"
+  },
+  "https://docs.openclaw.ai/platforms/mac/switch-to-npm": {
+    "title": "Switch an app-managed Gateway to npm",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/platforms/mac/switch-to-npm.md",
+    "hash": "67d8c8fde2ec48a0677458510df00f5f",
+    "last_scraped": "2026-12-21 13:42:38"
+  },
+  "https://docs.openclaw.ai/channels/telegram/rich-messages-and-media": {
+    "title": "Telegram rich messages and media",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/channels/telegram/rich-messages-and-media.md",
+    "hash": "89691654804a8fe544cc0e026b0115e2",
+    "last_scraped": "2026-12-21 13:42:39"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.12": {
+    "title": "v2026.12.12",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.12.md",
+    "hash": "a9cd42ded04ec5aeb10f453179e8149a",
+    "last_scraped": "2026-12-21 13:42:40"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/replies": {
+    "title": "Codex replies and final answers",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/replies.md",
+    "hash": "6d27fa3f31b1b184ca8724649bac3a58",
+    "last_scraped": "2026-12-21 13:42:41"
+  },
+  "https://docs.openclaw.ai/gateway/prometheus-metrics": {
+    "title": "Prometheus metric catalog",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/gateway/prometheus-metrics.md",
+    "hash": "65fda01cadfca3a3e05b9028ab402d7f",
+    "last_scraped": "2026-12-21 13:42:42"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/app-server-transport": {
+    "title": "Codex app-server transport",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/app-server-transport.md",
+    "hash": "9c75b00757d7ded9989b2676b5803f04",
+    "last_scraped": "2026-12-21 13:42:43"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/compaction": {
+    "title": "Codex compaction and transcript mirror",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/plugins/codex-harness/compaction.md",
+    "hash": "746ab4c914f1e13bf97be1fac5b9f135",
+    "last_scraped": "2026-12-21 13:42:44"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.13": {
+    "title": "v2026.12.13",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.13.md",
+    "hash": "41605697c0b8be9100861f7aff10137e",
+    "last_scraped": "2026-12-21 13:42:45"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.15": {
+    "title": "v2026.12.15",
+    "filepath": "/home/runner/work/openclaw_documentation/openclaw_documentation/releases/2026.12.15.md",
+    "hash": "b4b59594c23281ea84713204214697ed",
+    "last_scraped": "2026-12-21 13:42:46"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/sandbox-streaming.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:47"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/hooks.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:48"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/workspace-bootstrap-files.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:49"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.14.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:49"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/v1-support-contract.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:50"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.16.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:51"
+  },
+  "https://docs.openclaw.ai/providers/openai-compatible.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:51"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/recovery.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:52"
+  },
+  "https://docs.openclaw.ai/tools/browser/chromium-browsers.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:53"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/instructions-and-media.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:54"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/auth.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:54"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.17.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:55"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/dynamic-tools.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:56"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/timeouts.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:57"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/approval-and-sandbox.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:57"
+  },
+  "https://docs.openclaw.ai/channels/discord/sessions-and-events.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:58"
+  },
+  "https://docs.openclaw.ai/cli/browser-files-state-debugging.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:42:59"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/model-discovery.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:00"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/supervision.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:00"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/threads.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:01"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/permissions.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:02"
+  },
+  "https://docs.openclaw.ai/channels/troubleshooting-teams-slack-telegram.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:03"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/restricted-turns.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:04"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/queue-and-feedback.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:04"
+  },
+  "https://docs.openclaw.ai/platforms/mac/switch-to-npm.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:05"
+  },
+  "https://docs.openclaw.ai/channels/telegram/rich-messages-and-media.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:06"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.12.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:07"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/replies.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:07"
+  },
+  "https://docs.openclaw.ai/gateway/prometheus-metrics.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:08"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/app-server-transport.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:09"
+  },
+  "https://docs.openclaw.ai/plugins/codex-harness/compaction.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:10"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.13.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:10"
+  },
+  "https://docs.openclaw.ai/releases/2026.12.15.md": {
+    "title": null,
+    "error": true,
+    "last_scraped": "2026-12-21 13:43:11"
   }
 }

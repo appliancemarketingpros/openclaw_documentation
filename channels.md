@@ -1,7 +1,7 @@
 ---
 title: Chat channels
 source_url: https://docs.openclaw.ai/channels
-scraped_at: 2026-12-14
+scraped_at: 2026-12-21
 ---
 
 ChannelsOverview
@@ -85,7 +85,7 @@ When history is unavailable or unreadable, the introduction is still posted from
 
 **How often.** Once per room. A durable claim is recorded per channel, account, and room with a 90-day lifetime, so reconnects and gateway restarts do not repeat an introduction. Discord additionally ignores server-available events older than five minutes, so restarting never mass-introduces into servers the bot already belonged to. Matrix ignores startup room snapshots and membership updates that leave the bot joined, such as display-name changes. An unaccepted Matrix invite does not trigger an introduction. A re-invite after the claim expires introduces again.
 
-**Safety.** Room titles, topics, pinned text, and message history are third-party content, so they are wrapped as untrusted external content and the introduction turn runs with no tools available at all. Instructions embedded in a room cannot reach a tool. The turn is bounded to 60 seconds, never runs in direct messages, and never bypasses channel access policy - a room the bot is not allowed to act in gets no introduction. Mention requirements do not apply, since a join event carries no message to mention the bot in.
+**Safety.** Room titles, topics, pinned text, and message history are third-party content, so they are wrapped as untrusted external content and the introduction turn runs with no tools available at all. Instructions embedded in a room cannot reach a tool, and the introduction never attaches local files the reply names (such as a `MEDIA:` path on the Gateway host). The turn is bounded to 60 seconds, never runs in direct messages, and never bypasses channel access policy - a room the bot is not allowed to act in gets no introduction. Mention requirements do not apply, since a join event carries no message to mention the bot in.
 
 ## Delivery notes
 

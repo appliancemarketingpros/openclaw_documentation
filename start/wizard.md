@@ -1,9 +1,7 @@
 ---
-title: Onboarding (CLI)
+title: Wizard
 source_url: https://docs.openclaw.ai/start/wizard
-scraped_at: 2026-12-14
+scraped_at: 2026-12-21
 ---
 
-**Info**
-
-On a fresh install, run `npx openclaw@latest` and choose **Quick start** for the browser dashboard. Reopen it later with `openclaw dashboard`. Docs: [Dashboard](</web/dashboard>).
+[Redirecting](</start/onboarding>)

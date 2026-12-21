@@ -1,7 +1,7 @@
 ---
 title: Help
 source_url: https://docs.openclaw.ai/help
-scraped_at: 2026-12-14
+scraped_at: 2026-12-21
 ---
 
 HelpStart here
@@ -35,9 +35,9 @@ For official OpenClaw support, visit [community.openclaw.ai](<https://community.
 
 ## Testing
 
-  * [Testing](</help/testing>) \- test suites and Docker runners
-  * [Update and plugin tests](</help/testing-updates-plugins>) \- package update, migration, and plugin install validation
-  * [Live tests](</help/testing-live>) \- network-touching provider and CLI smokes
+  * [Testing](<https://github.com/openclaw/openclaw/blob/main/contributing/help/testing.md>) \- test suites and Docker runners
+  * [Update and plugin tests](<https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-updates-plugins.md>) \- package update, migration, and plugin install validation
+  * [Live tests](<https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live.md>) \- network-touching provider and CLI smokes
   * [Scripts](</help/scripts>) \- helper scripts under `scripts/` and when to prefer the CLI
 
 
