@@ -3,7 +3,7 @@
 > This repository contains a local Markdown mirror of the official [Openclaw documentation](https://docs.openclaw.ai/).
 > It is automatically updated every Monday to reflect any changes in the upstream documentation.
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-28
 
 ## Documentation Index
 
@@ -26,13 +26,11 @@
 ### Install
 
 - [Install](install.md) — [source](https://docs.openclaw.ai/install)
+- [Older Linux profile services](install/updating/legacy-linux-profiles.md) — [source](https://docs.openclaw.ai/install/updating/legacy-linux-profiles)
 
 ### Channels
 
 - [Chat channels](channels.md) — [source](https://docs.openclaw.ai/channels)
-- [Discord sessions and events](channels/discord/sessions-and-events.md) — [source](https://docs.openclaw.ai/channels/discord/sessions-and-events)
-- [Microsoft Teams, Slack, and Telegram troubleshooting](channels/troubleshooting-teams-slack-telegram.md) — [source](https://docs.openclaw.ai/channels/troubleshooting-teams-slack-telegram)
-- [Telegram rich messages and media](channels/telegram/rich-messages-and-media.md) — [source](https://docs.openclaw.ai/channels/telegram/rich-messages-and-media)
 
 ### Concepts
 
@@ -41,27 +39,24 @@
 
 ### Tools
 
-- [Chromium browsers](tools/browser/chromium-browsers.md) — [source](https://docs.openclaw.ai/tools/browser/chromium-browsers)
 - [Overview](tools.md) — [source](https://docs.openclaw.ai/tools)
+- [TinyFish](tools/tinyfish.md) — [source](https://docs.openclaw.ai/tools/tinyfish)
 
 ### Providers
 
-- [OpenAI-compatible providers](providers/openai-compatible.md) — [source](https://docs.openclaw.ai/providers/openai-compatible)
 - [Provider directory](providers.md) — [source](https://docs.openclaw.ai/providers)
+- [omp pass](providers/stencil.md) — [source](https://docs.openclaw.ai/providers/stencil)
 
 ### Platforms
 
 - [Platforms](platforms.md) — [source](https://docs.openclaw.ai/platforms)
-- [Switch an app-managed Gateway to npm](platforms/mac/switch-to-npm.md) — [source](https://docs.openclaw.ai/platforms/mac/switch-to-npm)
 
 ### Gateway
 
 - [Gateway runbook](gateway.md) — [source](https://docs.openclaw.ai/gateway)
-- [Prometheus metric catalog](gateway/prometheus-metrics.md) — [source](https://docs.openclaw.ai/gateway/prometheus-metrics)
 
 ### Cli
 
-- [Browser files, state, and debugging](cli/browser-files-state-debugging.md) — [source](https://docs.openclaw.ai/cli/browser-files-state-debugging)
 - [CLI reference](cli.md) — [source](https://docs.openclaw.ai/cli)
 
 ### Help
@@ -72,36 +67,16 @@
 
 - [Linux server](vps.md) — [source](https://docs.openclaw.ai/vps)
 
-### Plugins
+### Web
 
-- [Codex app-server transport](plugins/codex-harness/app-server-transport.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/app-server-transport)
-- [Codex approval and sandbox modes](plugins/codex-harness/approval-and-sandbox.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/approval-and-sandbox)
-- [Codex auth and environment isolation](plugins/codex-harness/auth.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/auth)
-- [Codex compaction and transcript mirror](plugins/codex-harness/compaction.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/compaction)
-- [Codex dynamic tools](plugins/codex-harness/dynamic-tools.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/dynamic-tools)
-- [Codex hook boundaries](plugins/codex-harness/hooks.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/hooks)
-- [Codex instructions, context, and media](plugins/codex-harness/instructions-and-media.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/instructions-and-media)
-- [Codex model discovery](plugins/codex-harness/model-discovery.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/model-discovery)
-- [Codex native permissions and elicitations](plugins/codex-harness/permissions.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/permissions)
-- [Codex process recovery](plugins/codex-harness/recovery.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/recovery)
-- [Codex queue steering and feedback upload](plugins/codex-harness/queue-and-feedback.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/queue-and-feedback)
-- [Codex replies and final answers](plugins/codex-harness/replies.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/replies)
-- [Codex restricted turns](plugins/codex-harness/restricted-turns.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/restricted-turns)
-- [Codex runtime v1 support contract](plugins/codex-harness/v1-support-contract.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/v1-support-contract)
-- [Codex sandbox process streaming](plugins/codex-harness/sandbox-streaming.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/sandbox-streaming)
-- [Codex session catalog and supervision](plugins/codex-harness/supervision.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/supervision)
-- [Codex thread bindings and supervision](plugins/codex-harness/threads.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/threads)
-- [Codex timeouts and turn settlement](plugins/codex-harness/timeouts.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/timeouts)
-- [Codex workspace bootstrap files](plugins/codex-harness/workspace-bootstrap-files.md) — [source](https://docs.openclaw.ai/plugins/codex-harness/workspace-bootstrap-files)
+- [Remote access page](web/remote-access.md) — [source](https://docs.openclaw.ai/web/remote-access)
 
 ### Releases
 
-- [v2026.12.12](releases/2026.12.12.md) — [source](https://docs.openclaw.ai/releases/2026.12.12)
-- [v2026.12.13](releases/2026.12.13.md) — [source](https://docs.openclaw.ai/releases/2026.12.13)
-- [v2026.12.14](releases/2026.12.14.md) — [source](https://docs.openclaw.ai/releases/2026.12.14)
-- [v2026.12.15](releases/2026.12.15.md) — [source](https://docs.openclaw.ai/releases/2026.12.15)
-- [v2026.12.16](releases/2026.12.16.md) — [source](https://docs.openclaw.ai/releases/2026.12.16)
-- [v2026.12.17](releases/2026.12.17.md) — [source](https://docs.openclaw.ai/releases/2026.12.17)
+- [v2026.12.18](releases/2026.12.18.md) — [source](https://docs.openclaw.ai/releases/2026.12.18)
+- [v2026.12.19](releases/2026.12.19.md) — [source](https://docs.openclaw.ai/releases/2026.12.19)
+- [v2026.12.20](releases/2026.12.20.md) — [source](https://docs.openclaw.ai/releases/2026.12.20)
+- [v2026.12.21](releases/2026.12.21.md) — [source](https://docs.openclaw.ai/releases/2026.12.21)
 
 ---
 

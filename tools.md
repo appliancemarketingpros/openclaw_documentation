@@ -1,9 +1,9 @@
 ---
 title: Overview
 source_url: https://docs.openclaw.ai/tools
-scraped_at: 2026-12-21
+scraped_at: 2026-12-28
 ---
 
 **Note**
 
-Code Mode and Tool Search are experimental OpenClaw agent surfaces. Codex harness runs use Codex-native code mode, native tool search, deferred dynamic tools, and nested tool calls instead of `tools.codeMode` or `tools.toolSearch`.
+Code Mode and Tool Search are experimental. Codex sessions use Codex's own versions instead of `tools.codeMode` and `tools.toolSearch`.
